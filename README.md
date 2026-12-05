@@ -7,7 +7,7 @@ AI that proposes and explains, and waits for your approval where it matters.
 
 | Project | What it does | Links |
 |---|---|---|
-| Regie | Every AI action recorded in a ledger, and carried out only after your approval. | [Live demo](https://regie-five.vercel.app/demo) · [Case](https://skyhan.app/en/projects/regie) |
+| Regie | Every AI action recorded in a ledger, and carried out only after your approval. | [Live demo](https://regie-five.vercel.app/demo) · [Code](https://github.com/SKYHAN51/regie) · [Case](https://skyhan.app/en/projects/regie) |
 | ZorgNotitie | The AI proposes the care note, the care worker decides (demo with synthetic data). | [Live demo](https://zorgnotitie.vercel.app) · [Code](https://github.com/SKYHAN51/zorgnotitie) · [Case](https://skyhan.app/en/projects/zorgnotitie) |
 | Reply Engine | Four AI agents recognise the question, search the knowledge base and write a draft. | [Live demo](https://reply-engine-beta.vercel.app) · [Case](https://skyhan.app/en/projects/reply-engine) |
 | AI Voice Receptionist | Answers the phone in Dutch, answers questions and books appointments. | [Live demo](https://voice-receptionist-mocha.vercel.app) · [Case](https://skyhan.app/en/projects/voice-receptionist) |
