@@ -12,7 +12,7 @@ AI that proposes and explains, and waits for your approval where it matters.
 | Reply Engine | Four AI agents recognise the question, search the knowledge base and write a draft. | [Live demo](https://reply-engine-beta.vercel.app) · [Case](https://skyhan.app/en/projects/reply-engine) |
 | AI Voice Receptionist | Answers the phone in Dutch, answers questions and books appointments. | [Live demo](https://voice-receptionist-mocha.vercel.app) · [Case](https://skyhan.app/en/projects/voice-receptionist) |
 | SMR Zorgpad | A stop-smoking care pathway for pharmacies, from sign-up to pharmacist alert. | [Code](https://github.com/SKYHAN51/smr-app) · [Case](https://skyhan.app/en/projects/smr-zorgpad) |
-| K-RAN | A bilingual learning app for young children: 200+ words in 16 worlds. | [App](https://master.k-ran.pages.dev) · [Case](https://skyhan.app/en/projects/k-ran) |
+| K-RAN | A bilingual learning app for young children: 200+ words in 16 worlds. | [App](https://feat-candy-look.k-ran.pages.dev) · [Case](https://skyhan.app/en/projects/k-ran) |
 | RMK Autoservice | A website with an appointment system and a WhatsApp link, live on rmka.nl. | [rmka.nl](https://rmka.nl) · [Case](https://skyhan.app/en/projects/rmk-autoservice) |
 
 The code of most projects is private; each case on skyhan.app explains how it works.
