@@ -9,11 +9,12 @@ AI that proposes and explains, and waits for your approval where it matters.
 |---|---|---|
 | Regie | Every AI action recorded in a ledger, and carried out only after your approval. | [Live demo](https://regie-five.vercel.app/demo) · [Code](https://github.com/SKYHAN51/regie) · [Case](https://skyhan.app/en/projects/regie) |
 | ZorgNotitie | The AI proposes the care note, the care worker decides (demo with synthetic data). | [Live demo](https://zorgnotitie.vercel.app) · [Code](https://github.com/SKYHAN51/zorgnotitie) · [Case](https://skyhan.app/en/projects/zorgnotitie) |
+| Tweede Lijn | Second-line customer service: the case file is ready, the AI drafts, seven fixed checks test it and a person decides. | [Live demo](https://tweede-lijn.vercel.app) · [Case](https://skyhan.app/en/projects/tweede-lijn) |
 | Reply Engine | Four AI agents recognise the question, search the knowledge base and write a draft. | [Live demo](https://reply-engine-beta.vercel.app) · [Case](https://skyhan.app/en/projects/reply-engine) |
 | AI Voice Receptionist | Answers the phone in Dutch, answers questions and books appointments. | [Live demo](https://voice-receptionist-mocha.vercel.app) · [Case](https://skyhan.app/en/projects/voice-receptionist) |
 | SMR Zorgpad | A stop-smoking care pathway for pharmacies, from sign-up to pharmacist alert. | [Code](https://github.com/SKYHAN51/smr-app) · [Case](https://skyhan.app/en/projects/smr-zorgpad) |
 | K-RAN | A bilingual learning app for young children: 200+ words in 16 worlds. | [App](https://feat-candy-look.k-ran.pages.dev) · [Case](https://skyhan.app/en/projects/k-ran) |
-| RMK Autoservice | A website with an appointment system and a WhatsApp link, live on rmka.nl. | [rmka.nl](https://rmka.nl) · [Case](https://skyhan.app/en/projects/rmk-autoservice) |
+| RMK Autoservice | The website of a garage in Duiven, in use there: customers ask for an appointment via WhatsApp. | [rmka.nl](https://rmka.nl) · [Case](https://skyhan.app/en/projects/rmk-autoservice) |
 
 The code of most projects is private; each case on skyhan.app explains how it works.
 
